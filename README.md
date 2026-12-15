@@ -1,27 +1,39 @@
-<!-- Midnight Blue & Obsidian Black Wave Header -->
+<!-- 1. Top Dark Midnight-Blue Hero Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:050c1a,100:0f2347&height=190&section=header&text=Haya%20Manzoor&fontSize=42&fontColor=e2e8f0&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer%20%7C%20UI%2FUX%20%26%20Digital%20Design&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:010409,50:0a192f,100:112240&height=160&section=header&text=HAYA%20MANZOOR&fontSize=38&fontColor=e2e8f0&fontAlign=70&fontAlignY=45&desc=AI%20%26%20Full-Stack%20Developer%20%7C%20UI%2FUX%20%26%20Digital%20Design&descAlign=70&descAlignY=68&descSize=14" width="100%" />
 </div>
 
-<!-- Subtle Steel-Blue Typing Prompt -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=60A5FA&center=true&vCenter=true&width=520&lines=%3E+system+online+%E2%80%94+welcome_;AI+%26+Full-Stack+Web+Developer;Building+Practical+Digital+Products;UI%2FUX+%26+Creative+Tech+Enthusiast" alt="Typing SVG" />
-</p>
+<br/>
 
-<!-- Pitch Black & Midnight Navy Badges -->
-<p align="center">
-  <img src="https://img.shields.io/github/followers/HayaManzzoorr?label=FOLLOWERS&style=for-the-badge&color=0f2347&labelColor=010409" />
-  <img src="https://img.shields.io/github/stars/HayaManzzoorr?label=STARS&style=for-the-badge&color=0f2347&labelColor=010409" />
-  <img src="https://komarev.com/ghpvc/?username=HayaManzzoorr&label=VIEWS&style=for-the-badge&color=0f2347&labelColor=010409" />
-</p>
+<!-- 2. Two-Column "About Me" (Code Block Left + Aesthetic Image Right) -->
+### 🎯 About Me
 
----
+<table>
+  <tr>
+    <td width="58%" valign="top">
 
-### `whoami`
-I'm **Haya Manzoor** — a **BCA student specializing in Artificial Intelligence and Full-Stack Development**. I enjoy bridging technical engineering with creative design, building practical web applications through hands-on projects and hackathons while exploring **AI, UI/UX, and digital product design**. Currently focused on sharpening programming fundamentals, full-stack architecture, and problem-solving for software engineering roles.
+```javascript
+const haya = {
+  role: "AI & Full-Stack Developer",
+  education: "BCA (AI & Full Stack)",
+  location: "Kerala, India",
 
----
+  building: [
+    "Full-Stack Web Applications",
+    "AI-Integrated Digital Products",
+    "PassX (Anavandi Hackathon Top 30)"
+  ],
 
-### 🛠️ Tech Stack & Tools
-<p align="center">
-  <img src="
+  learning: [
+    "Data Structures & Algorithms",
+    "System Design & Backend APIs",
+    "UI/UX & Product Design"
+  ],
+
+  stack: {
+    languages: ["Python", "JavaScript", "C", "C++"],
+    web: ["Flask", "HTML5", "CSS3"],
+    database: ["SQLite"],
+    tools: ["Git", "GitHub", "VS Code", "Figma"]
+  }
+};
