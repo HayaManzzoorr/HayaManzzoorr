@@ -5,17 +5,15 @@
 
 <br/>
 
-<!-- 2. Two-Column "About Me" (Code Block Left + Aesthetic Image Right) -->
+<!-- 2. Two-Column About Me Section -->
 ### 🎯 About Me
 
 <table>
   <tr>
     <td width="58%" valign="top">
-
-```javascript
-const haya = {
-  role: "AI & Full-Stack Developer",
-  education: "BCA (AI & Full Stack)",
+<pre><code class="language-javascript">const haya = {
+  role: "AI &amp; Full-Stack Developer",
+  education: "BCA (AI &amp; Full Stack)",
   location: "Kerala, India",
 
   building: [
@@ -25,9 +23,9 @@ const haya = {
   ],
 
   learning: [
-    "Data Structures & Algorithms",
-    "System Design & Backend APIs",
-    "UI/UX & Product Design"
+    "Data Structures &amp; Algorithms",
+    "System Design &amp; Backend APIs",
+    "UI/UX &amp; Product Design"
   ],
 
   stack: {
@@ -36,4 +34,8 @@ const haya = {
     database: ["SQLite"],
     tools: ["Git", "GitHub", "VS Code", "Figma"]
   }
-};
+};</code></pre>
+      <blockquote><em>"The best way to predict the future is to invent it."</em> — Alan Kay</blockquote>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="
